@@ -1,0 +1,10 @@
+{
+  "exhibition": { "slots": 4, "theme": "faith", "maxPerCity": 2, "maxPerType": 2 },
+  "items": [
+    { "id": "E1", "name": "Old Parish Church", "city": "Pedra Azul", "type": "church", "yearBuilt": 1701, "significance": 90, "condition": 58, "documentation": 82, "rarity": 74, "themes": ["faith"], "protected": true },
+    { "id": "E2", "name": "Guild Hall Facade", "city": "Pedra Azul", "type": "facade", "yearBuilt": 1820, "significance": 78, "condition": 81, "documentation": 66, "rarity": 55, "themes": ["craft", "civic"], "protected": true },
+    { "id": "E3", "name": "Pilgrims' Hostel", "city": "Vila do Rio", "type": "house", "yearBuilt": 1765, "significance": 83, "condition": 44, "documentation": 35, "rarity": 80, "themes": ["faith", "dwelling"] },
+    { "id": "E4", "name": "Clock Tower", "city": "Vila do Rio", "type": "tower", "yearBuilt": 1890, "significance": 71, "condition": 89, "documentation": 90, "rarity": 48, "themes": ["civic"], "protected": true },
+    { "id": "E5", "name": "Riverside Chapel", "city": "Porto das Pedras", "type": "church", "yearBuilt": 1654, "significance": 87, "condition": 63, "documentation": 71, "rarity": 85, "themes": ["faith"], "protected": true }
+  ]
+}
